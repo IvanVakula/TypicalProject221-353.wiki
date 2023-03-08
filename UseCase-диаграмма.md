@@ -1,1 +1,1 @@
-# Здесь будет UseCase диаграмма
+![](https://i.imgur.com/2VCWPVP.png)
